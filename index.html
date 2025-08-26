@@ -74,6 +74,8 @@
   $("#myForm").on("submit", function(event) {
     event.preventDefault();
 
+    let username = $("#username").val();
+    let email = $("#email").val();
     let password = $("#password").val();
     let confirmPassword = $("#confirm-password").val();
     let errorMsg = "";
@@ -94,8 +96,13 @@
       $("#error").text(errorMsg).css("color", "red");
     } else {
       $("#error").text("✅ Registration successful!").css("color", "green");
+
+       console.log("Username:", username);
+      console.log("Email:", email);
+      console.log("Password:", password);
     }
   });
 </script>
-</body>
+ </body>
 </html>
+ 
